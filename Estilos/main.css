@@ -1,0 +1,104 @@
+:root {
+    --bg-primary: #0F172A;
+    --bg-secondary: #1E293B;
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --accent: #38BDF8;
+    --accent-important: #F43F5E;
+}
+
+main {
+    padding: 2rem 1.5rem 4rem;
+    display: grid;
+    gap: 2rem;
+}
+
+#hero {
+    padding: 2rem 0 0.5rem;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    margin-bottom: 1rem;
+    max-width: 780px;
+}
+
+.hero-copy {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 720px;
+    margin-bottom: 1.5rem;
+}
+
+.btn-cta {
+    display: inline-block;
+    padding: 0.9rem 1.4rem;
+    margin-top: 15px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--accent), #0ea5e9);
+    color: #020617;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(56, 189, 248, 0.22);
+}
+
+.accent-important {
+    color: var(--accent-important);
+    font-weight: 700;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.card,
+.highlight,
+.contact-card {
+    background: var(--bg-secondary);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 32px rgba(2, 6, 23, 0.18);
+}
+
+.card h2,
+.highlight h2,
+.contact-card h2 {
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.card p,
+.highlight p,
+.contact-card p {
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 1.25rem 1rem 3rem;
+    }
+
+    #hero {
+        padding-top: 1rem;
+    }
+}

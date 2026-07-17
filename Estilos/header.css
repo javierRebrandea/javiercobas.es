@@ -1,0 +1,109 @@
+.mi-header {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(100%, 1400px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: rgba(15, 23, 42, 0.86);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    z-index: 1000;
+}
+
+.mi-logo {
+    font-size: 24px;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--accent), var(--text-primary));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.mi-logo:hover {
+    transform: scale(1.03);
+    filter: brightness(1.2);
+}
+
+.menu-header {
+    display: flex;
+    align-items: center;
+}
+
+.lista-menu-header {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lista-menu-header a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.lista-menu-header a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -6px;
+    left: 0;
+    background-color: var(--accent);
+    transition: width 0.3s ease;
+}
+
+.lista-menu-header a:hover::after {
+    width: 100%;
+}
+
+.lista-menu-header a:hover {
+    color: var(--text-primary);
+}
+
+.lista-menu-header li:last-child a {
+    background: linear-gradient(135deg, var(--accent), var(--accent-important));
+    color: #020617;
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lista-menu-header li:last-child a::after {
+    display: none;
+}
+
+.lista-menu-header li:last-child a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.28);
+}
+
+@media (max-width: 768px) {
+    .mi-header {
+        padding: 15px 5% 25px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .lista-menu-header {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .lista-menu-header a {
+        font-size: 14px;
+    }
+}
